@@ -1,0 +1,106 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e6e9ef;
+    font-family: 'Segoe UI', sans-serif;
+}
+.container{
+    text-align: center;
+}
+
+/* CLOCK */
+.clock{
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    position: relative;
+    background: #e6e9ef;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    box-shadow: 15px 15px 30px #c8ccd1 , -15px -15px 30px #ffffff;
+}
+
+/* INNER DIAL */
+.clock::before{
+    content: " ";
+    position: absolute;
+    width: 85%;
+    height: 85%;
+    border-radius: 50%;
+    box-shadow: inset 8px 8px 15px #c8ccd1, inset -8px -8px 15px #ffffff;
+}
+
+/* NUMBER */
+.number{
+    position: absolute;
+    font-size: 18px;
+    color: #4b5563;
+    font-weight: 500;
+}
+
+.n12{ top: 15px; left: 50%; transform: translateX(-50%); margin-top: 10px;}
+
+.n3{right: 15px;  transform: translateY(-50%); margin-right: 10px;} 
+
+.n6{bottom: 15px; left: 50%; transform: translateX(-50%); margin-bottom: 10px;}
+
+.n9{left: 15px; top: 50%; transform: translateY(-50%); margin-left: 10px;}
+
+/* HANDS */
+.hand{
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform-origin: bottom;
+    transform: rotateX(-50%) rotate(0deg);
+    border-radius: 10px;
+}
+
+.hour{
+    width: 6px;
+    height: 60px;
+    background: #1f2937;
+}
+
+.minute{
+    width: 4px;
+    height: 80px;
+    background: #374151;
+}
+
+.second{
+    width: 2px;
+    height: 90px;
+    background: #ef4444;
+}
+
+/* CENTER DOT */
+.center{
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    background: #ef4444;
+    border-radius: 50%;
+    z-index: 10;
+}
+
+/* DIGITAL */
+.digital{
+    margin-top: 40px;
+}
+
+#time{
+    font-size: 64px;
+    margin: 0;
+    font-weight: 600;
+    color: #111827;
+}
+
+#ampm{
+    margin-top: 10px;
+    color: #6b7280;
+}
